@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Form Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="form-container">
+        <h1>Feedback Form</h1>
+        <p class="description">Please fill out this form to share your feedback.</p>
+
+        <form id="feedbackForm" method="POST" action="/submit" enctype="multipart/form-data">
+
+            <!-- NAME -->
+            <div class="form-group">
+                <label for="name">NAME: <span>*</span></label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <!-- COLLEGE NAME -->
+            <div class="form-group">
+                <label>COLLEGE NAME: <span>*</span></label>
+                <div class="radio-group">
+                    <input type="radio" name="college" value="Shree Sathyam" required> Shree Sathyam College of Engineering and
+                    Technology<br>
+                    <input type="radio" name="college" value="GCE Salem"> GOVERNMENT COLLEGE OF ENGINEERING - SALEM<br>
+                    <input type="radio" name="college" value="AVS Batch 1"> AVS Engineering College - (Batch 1)<br>
+                    <input type="radio" name="college" value="AVS Batch 2"> AVS Engineering College - (Batch 2)<br>
+                    <input type="radio" name="college" value="AVS Batch"> AVS Engineering College - (Batch)<br>
+                    <input type="radio" name="college" value="Bharathiyar"> Bharathiyar Institute of Engineering for Women<br>
+                    <input type="radio" name="college" value="Ganesh"> Ganesh College of Engineering<br>
+                    <input type="radio" name="college" value="Mahendra"> MAHENDRA COLLEGE OF ENGINEERING<br>
+                    <input type="radio" name="college" value="Salem Engg 1"> SALEM COLLEGE OF ENGINEERING AND TECHNOLOGY - (Batch 1)<br>
+                    <input type="radio" name="college" value="Salem Engg 2"> SALEM COLLEGE OF ENGINEERING AND TECHNOLOGY - (Batch 2)<br>
+                    <input type="radio" name="college" value="Tagore"> Tagore Institute of Engineering and Technology<br>
+                    <input type="radio" name="college" value="VSA"> VSA GROUP OF INSTITUTIONS<br>
+                    <input type="radio" name="college" value="AVS Tech"> AVS COLLEGE OF TECHNOLOGY<br>
+                </div>
+            </div>
+
+            <!-- ATTENDANCE -->
+            <div class="form-group">
+                <label>ATTENDANCE (PDF/DOC, Max 10 MB) <span>*</span></label>
+                <input type="file" name="attendance" accept=".pdf,.doc,.docx" required>
+            </div>
+
+            <!-- GEOTAG IMAGES -->
+            <div class="form-group">
+                <label>GEOTAG IMAGES (Max 10 MB)<span>*</span></label>
+                <input type="file" name="geotag" accept="image/*" required>
+            </div>
+
+            <!-- VIDEOS -->
+            <div class="form-group">
+                <label>VIDEOS (Max 10 MB)<span>*</span></label>
+                <input type="file" name="video" accept="video/*" required>
+            </div>
+
+            <!-- DATE -->
+            <div class="form-group">
+                <label for="date">DATE: <span>*</span></label>
+                <input type="date" id="date" name="date" required>
+            </div>
+
+            <!-- DAY -->
+            <div class="form-group">
+                <label>DAY <span>*</span></label>
+                <div class="radio-group">
+                    <input type="radio" name="day" value="Day 1" required> Day 1<br>
+                    <input type="radio" name="day" value="Day 2"> Day 2<br>
+                    <input type="radio" name="day" value="Day 3"> Day 3<br>
+                    <input type="radio" name="day" value="Day 4"> Day 4<br>
+                    <input type="radio" name="day" value="Day 5"> Day 5<br>
+                    <input type="radio" name="day" value="Day 6"> Day 6<br>
+                    <input type="radio" name="day" value="Day 7"> Day 7<br>
+                    <input type="radio" name="day" value="Day 8"> Day 8<br>
+                    <input type="radio" name="day" value="Day 9"> Day 9<br>
+                    <input type="radio" name="day" value="Day 10"> Day 10<br>
+                    <input type="radio" name="day" value="Day 11"> Day 11<br>
+                    <input type="radio" name="day" value="Day 12"> Day 12<br>
+                </div>
+            </div>
+
+            <div class="buttons">
+                <button type="submit">Submit</button>
+                <button type="reset" class="reset">Clear Form</button>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
